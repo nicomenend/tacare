@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>TaCare · Prototipo conectado</title>
+  <meta name="description" content="TaCare: app de seguimiento de medicación con vista de paciente y de cuidador sincronizadas.">
+  <meta name="theme-color" content="#f5f4ef">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2312313a'/%3E%3Cpath d='M16 23s-6-3.9-6-8.2A3.4 3.4 0 0 1 16 12.7a3.4 3.4 0 0 1 6 2.1C22 19.100 16 23 16 23z' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="stage">
+    <header class="hero">
+      <div>
+        <p class="kicker">PROTOTIPO CONECTADO</p>
+        <h1>Cuidados que os mantienen cerca.</h1>
+        <p class="lede">Dos experiencias distintas, sincronizadas en tiempo real.</p>
+      </div>
+      <div id="sync-chip" class="sync-chip" role="status" aria-live="polite"></div>
+    </header>
+
+    <nav class="tabs" id="tabs" aria-label="Cambiar de vista">
+      <button type="button" class="tab" data-action="view" data-role="patient">Paciente · Elena</button>
+      <button type="button" class="tab" data-action="view" data-role="caregiver">Cuidador · Marcos</button>
+    </nav>
+
+    <section class="phones">
+      <div class="col" data-role="patient">
+        <p class="col-label"><i class="dot dot-green"></i>Paciente · Elena</p>
+        <div class="phone phone-patient">
+          <div class="screen">
+            <div class="statusbar" aria-hidden="true"><span>9:41</span><i class="island"></i><span class="sb-icons">▮▮▮ ◠ ▬</span></div>
+            <div class="scroll" id="patient-root"></div>
+            <div class="overlay" id="patient-overlay"></div>
+            <div class="toasts" id="toasts-patient" aria-live="polite"></div>
+            <i class="home-bar" aria-hidden="true"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="between" id="between" aria-hidden="true"></div>
+
+      <div class="col" data-role="caregiver">
+        <p class="col-label"><i class="dot dot-blue"></i>Cuidador · Marcos</p>
+        <div class="phone phone-caregiver">
+          <div class="screen">
+            <div class="statusbar" aria-hidden="true"><span>9:41</span><i class="island"></i><span class="sb-icons">▮▮▮ ◠ ▬</span></div>
+            <div class="scroll" id="caregiver-root"></div>
+            <div class="overlay" id="caregiver-overlay"></div>
+            <div class="toasts" id="toasts-caregiver" aria-live="polite"></div>
+            <i class="home-bar" aria-hidden="true"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="modal" hidden></div>
+  <div id="scanner" hidden></div>
+  <input type="file" id="img-input" accept="image/*" hidden>
+
+  <script src="app.js"></script>
+</body>
+</html>
