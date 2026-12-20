@@ -11,9 +11,6 @@ Es el proyecto de Progreso 3 del NRC 5447 (Equipo 03). Partimos del prototipo qu
 HTML, CSS y JavaScript sin frameworks. No hay servidor: los datos se guardan en `localStorage`, así que las dos vistas se sincronizan entre pestañas del mismo navegador, no entre dos teléfonos distintos. El QR de vinculación y la llamada son simulados. Más detalle en [docs/07-tecnologia.md](docs/07-tecnologia.md).
 
 
-## Publicarla en GitHub Pages
-
-Subir los archivos a la raíz de la rama `main`, ir a Settings → Pages, elegir "Deploy from a branch", rama `main` y carpeta `/ (root)`. A los pocos minutos queda en la URL de arriba.
 
 ## Enlaces
 
