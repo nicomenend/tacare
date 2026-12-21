@@ -1,9 +1,8 @@
-# Sprints
+
 
 # Sprints
 
-Borrador hecho el 20 de diciembre de 2026 con lo que ya está armado partiendo del prototipo de Figma Make. Todavía nos falta probar la app en celular y en compu, así que aquí no ponemos resultados de pruebas. El backlog completo (H1 a H12) está en [taller-agil.docx](taller-agil.docx).
-
+Borrador hecho el 17 de diciembre de 2026 con lo que ya está armado partiendo del prototipo de Figma Make. 
 ## Sprint 1 (planeado del 7 al 13 de diciembre)
 
 Estas son las fechas que pusimos en el taller, no son fechas de cierre real. La idea del sprint era vincular a la paciente con el cuidador y ver la confirmación de una toma al momento.
